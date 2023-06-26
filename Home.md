@@ -1,0 +1,2 @@
+Welcome to the Awesome-tools wiki!
+A curated list of useful tools and resources for developers, designers, and other professionals. This repository would include categories such as code editors, productivity apps, design tools, and more. It would be a collaborative effort where anyone can contribute their favorite tools and share knowledge.
